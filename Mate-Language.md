@@ -57,7 +57,7 @@ Restrict a field to a specific set of symbolic values:
 orientation: { oneOf: { #top . #right . #left . #bottom } }
 ```
 
-Here some examples:
+Here an example:
 
 ```mate
 Player -> {
