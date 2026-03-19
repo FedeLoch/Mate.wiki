@@ -1,5 +1,3 @@
-# How Mate Works
-
 Mate is a grammar-driven framework for generating, parsing, and validating **object graphs**. It provides a declarative language to define the structure (types, fields, constraints, and relationships) of interconnected object instances. Much like a traditional grammar defines valid sentences in a language, a Mate grammar defines valid object graphs in a software system.
 
 ## Core Concepts
